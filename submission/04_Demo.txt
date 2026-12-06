@@ -1,4 +1,4 @@
 URL: https://yerasyl-portfolio.infinityfree.me/
 Commit: v1.0 (not created)
 Test credentials: not required
-Known limitations: owner screenshot shows desktop RU launch; further hosted verification and final submission pending. See submission.json.
+Known limitations: owner screenshots show desktop KK/RU/EN and 400 px KK; 375 px and other hosted tests and final submission pending. See submission.json.

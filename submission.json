@@ -14,7 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Deployment observed in the owner's desktop Chrome screenshot on 2026-12-06 (RU). Independent web fetch unsuccessful; KK/EN, mobile, real storage, links and deployed asset verification pending.",
+    "Owner screenshots on 2026-12-06 show HTTPS desktop in KK/RU/EN and responsive KK at 400 x 642 CSS pixels. Hosted 375 px, real storage, link/asset checks, console diagnostics and second browser remain unverified.",
     "Previous school and achievements not supplied; student content review, second-person testing, teacher checkpoints, complete AI evidence, final reports and release pending.",
     "Repository must be renamed and course-template provenance verified."
   ]
