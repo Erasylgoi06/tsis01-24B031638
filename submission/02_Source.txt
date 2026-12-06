@@ -1,4 +1,4 @@
-Repository: https://github.com/Erasylgoi06/CSCI2208
+Repository: https://github.com/Erasylgoi06/tsis01-24B031638
 Vibe coding platform: ChatGPT
 Vibe project URL: not supplied; AI evidence records actual conversation.
-Required repository name: tsis01-24B031638; rename and update URLs before final release.
+Repository name verified; course-template provenance unconfirmed.
