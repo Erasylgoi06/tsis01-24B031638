@@ -1,0 +1,4 @@
+URL: pending InfinityFree deployment
+Commit: v1.0 (not created)
+Test credentials: not required
+Known limitations: see submission.json.

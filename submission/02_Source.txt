@@ -1,0 +1,4 @@
+Repository: https://github.com/Erasylgoi06/CSCI2208
+Vibe coding tool: ChatGPT
+Vibe project URL: pending
+Draft; required repository name and template provenance pending.

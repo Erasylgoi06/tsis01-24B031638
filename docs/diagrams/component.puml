@@ -1,0 +1,15 @@
+@startuml
+actor Visitor
+node Browser {
+ component "HTML" as H
+ component "CSS" as C
+ component "Language controller" as A
+ component "Translation dictionaries" as D
+ database "Local storage" as L
+}
+Visitor --> H
+H --> C
+H --> A
+A --> D
+A --> L
+@enduml

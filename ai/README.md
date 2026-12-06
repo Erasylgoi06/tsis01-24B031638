@@ -1,0 +1,2 @@
+# AI exchange evidence
+Actual exchanges must contain exact prompts and complete responses, tool/model when visible, date, stage, output used, problems found, changes made and verification sources. Six meaningful exchanges are required: planning, implementation, testing, debugging, refactoring and review. Do not invent conversations or claim owner verification. Copy real exchanges from ChatGPT and record student assessment.

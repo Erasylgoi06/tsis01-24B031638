@@ -1,0 +1,6 @@
+# T6 — Testing and security
+The previous local draft recorded 14 checks passing in a real Chromium rendering with HTML/CSS/JS injected in memory, not on a hosted page. Direct local HTTP and file navigation were blocked by that environment. Storage was mocked. Anchor checks verified targets rather than actual clicks. The image-alt check was vacuous because no images were used. The repository version adds a GitHub link and changes contact/school text. Rerun tests for this version before reporting results. No public HTTPS, cross-browser or second-person result is claimed.
+
+Manual user testing with at least one other person: NOT DONE. Ask a person to switch all languages, navigate, read the project and privacy sections, and test at mobile width. Record date, observations, defects, corrections and evidence.
+
+Before release: run the hosted browser checks, verify asset network responses, click links, inspect certificate and mixed content, check actual storage, try a second browser, test keyboard navigation and reduced motion. Review translations and professional link. No form or login, so input validation/authentication are not applicable. Inspect staged files and history for secrets. Keep source backup.
