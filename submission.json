@@ -14,8 +14,8 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Owner screenshots on 2026-12-06 show HTTPS desktop in KK/RU/EN and responsive KK at 400 x 642 CSS pixels. Hosted 375 px, real storage, link/asset checks, console diagnostics and second browser remain unverified.",
-    "Previous school and achievements not supplied; student content review, second-person testing, teacher checkpoints, complete AI evidence, final reports and release pending.",
-    "Repository must be renamed and course-template provenance verified."
+    "Hosted screenshots confirm desktop KK/RU/EN and mobile KK at 400 px; hosted 375 px, real storage, link/asset diagnostics, second browser and second-person test not yet verified.",
+    "Previous school and achievements not supplied. Reflection draft and review decisions need student verification. Teacher approvals not documented. AI evidence does not yet establish all required stages.",
+    "Repository name and course-template provenance pending. Final tag not created."
   ]
 }
