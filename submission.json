@@ -2,7 +2,7 @@
   "student_id": "24B031638",
   "full_name": "Yerasyl Amanbek",
   "group": "Tue, 16 - 19",
-  "site_url": "https://",
+  "site_url": "https://yerasyl-portfolio.infinityfree.me/",
   "repo_url": "https://github.com/Erasylgoi06/CSCI2208",
   "release_tag": "v1.0",
   "vibe_platform": "ChatGPT",
@@ -14,7 +14,8 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Working draft; InfinityFree deployment, previous school, achievements, student content review, second-person testing, teacher checkpoints, AI evidence and final release pending.",
+    "Deployment observed in the owner's desktop Chrome screenshot on 2026-12-06 (RU). Independent web fetch unsuccessful; KK/EN, mobile, real storage, links and deployed asset verification pending.",
+    "Previous school and achievements not supplied; student content review, second-person testing, teacher checkpoints, complete AI evidence, final reports and release pending.",
     "Repository must be renamed and course-template provenance verified."
   ]
 }
