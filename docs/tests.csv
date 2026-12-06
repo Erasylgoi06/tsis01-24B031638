@@ -1,15 +1,15 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
-"T-01","AC-01","language","Select KK","Kazakh title, language and content","Kazakh title, language and content","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-02","AC-01","language","Select RU","Russian title, language and content","Russian title, language and content","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-03","AC-01","language","Select EN","English title, language and content","English title, language and content","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-04","AC-02","navigation","Inspect all eight navigation anchors","All eight sections reachable by valid anchor targets","All eight sections reachable by valid anchor targets","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-05","AC-03","content","Read project cards","Two concept cards, no launch claim","Two concept cards, no launch claim","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-06","AC-04","privacy","Read privacy statement","No sign-in, form, analytics or database stated; no form","No sign-in, form, analytics or database stated; no form","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-07","AC-05","responsive","375px viewport; switch KK, RU, EN","No overflow in three languages","No overflow in three languages","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-08","AC-06","accessibility","Tab from page start","Skip link receives keyboard focus","Skip link receives keyboard focus","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-09","AC-07","storage","Select RU and reload","RU remains selected with storage mock","RU remains selected with storage mock","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-10","AC-08","content","Inspect section markers","Eight unique required data-section markers","Eight unique required data-section markers","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-11","","error handling","Store unsupported language then reload","Fallback to English with storage mock","Fallback to English with storage mock","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-12","","metadata","Inspect document metadata","UTF-8 and viewport declared","UTF-8 and viewport declared","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-13","","security","Inspect image and script URLs","No images; no external HTTP assets","No images; no external HTTP assets","PASS","2026-12-06","docs/evidence/test-run.txt",""
-"T-14","","quality","Inspect browser errors and resource responses","No script errors (HTTP not tested)","No script errors (HTTP not tested)","PASS","2026-12-06","docs/evidence/test-run.txt",""
+T-01,AC-01,language,Select KK,"Kazakh title, language and content","Kazakh title, language and content",PASS,2026-12-06,docs/evidence/t-01.png,
+T-02,AC-01,language,Select RU,"Russian title, language and content","Russian title, language and content",PASS,2026-12-06,docs/evidence/t-02.png,
+T-03,AC-01,language,Select EN,"English title, language and content","English title, language and content",PASS,2026-12-06,docs/evidence/t-03.png,
+T-04,AC-02,navigation,Inspect all eight navigation anchors,All eight sections have valid anchor targets (no click test),All eight sections have valid anchor targets (no click test),PASS,2026-12-06,docs/evidence/t-04.png,
+T-05,AC-03,content,Read project cards,"Two concept cards, no launch claim","Two concept cards, no launch claim",PASS,2026-12-06,docs/evidence/t-05.png,
+T-06,AC-04,privacy,Read privacy statement,"No sign-in, form, analytics or database stated; no form","No sign-in, form, analytics or database stated; no form",PASS,2026-12-06,docs/evidence/t-06.png,
+T-07,AC-05,responsive,"375px viewport; switch KK, RU, EN",No overflow in three languages,No overflow in three languages,PASS,2026-12-06,docs/evidence/t-07.png,
+T-08,AC-06,accessibility,Tab from page start,Skip link receives keyboard focus,Skip link receives keyboard focus,PASS,2026-12-06,docs/evidence/t-08.png,
+T-09,AC-07,storage,Select RU and reload,RU remains selected with storage mock,RU remains selected with storage mock,PASS,2026-12-06,docs/evidence/t-09.png,
+T-10,AC-08,content,Inspect section markers,Eight unique required data-section markers,Eight unique required data-section markers,PASS,2026-12-06,docs/evidence/t-10.png,
+T-11,,error handling,Store unsupported language then reload,Fallback to English with storage mock,Fallback to English with storage mock,PASS,2026-12-06,docs/evidence/t-11.png,
+T-12,,metadata,Inspect document metadata,UTF-8 and viewport declared,UTF-8 and viewport declared,PASS,2026-12-06,docs/evidence/t-12.png,
+T-13,,security,Inspect image and script URLs,No images; no external HTTP assets in inspected markup,No images; no external HTTP assets in inspected markup,PASS,2026-12-06,docs/evidence/t-13.png,
+T-14,,quality,Inspect browser errors and resource responses,No script errors (HTTP not tested),No script errors (HTTP not tested),PASS,2026-12-06,docs/evidence/t-14.png,
