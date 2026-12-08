@@ -1,4 +1,0 @@
-URL: https://yerasyl-portfolio.infinityfree.me/
-Commit: v1.0
-Test credentials: not required
-Known limitations: hosted 375px/all mobile languages, real storage, link/network and second-browser tests pending; see submission.json. Owner must create the release tag after review.

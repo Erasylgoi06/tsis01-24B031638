@@ -1,4 +1,9 @@
-# TSIS 01 — Personal portfolio (draft)
-Original static KK/RU/EN portfolio, built with ChatGPT. Review biography and translations before final release. The deployable website is in `src/`. Open `src/index.html` locally or run `python -m http.server 8000 --directory src`.
-
-Scope: public informational portfolio, no authentication, backend, analytics or form. No secrets or private data. This is a working repository, not a final submission. Live preview: https://yerasyl-portfolio.infinityfree.me/ (owner screenshots confirm desktop KK/RU/EN and 400 px KK rendering; full hosted checks pending). Repository name and uploaded screenshot files have been verified. Course-template provenance and student verification remain pending. Use v1.0 only after completion.
+# Assignment 06 — Inventory availability checker
+Software Engineering / Yerasyl Amanbek
+This isolated branch does not alter the TSIS main branch or v1.0 tag.
+Run Python 3: `python checker.py '[10,3]'` or `python test_checker.py`.
+The workbook implementation is provided separately in the submission ZIP. Create a visual worksheet with stock in A4, request in B4, and this formula in C4:
+```excel
+=IFERROR(IF(AND(ISNUMBER(A4),ISNUMBER(B4),A4>=0,A4<=1000,B4>=1,B4<=1000,MOD(A4,1)=0,MOD(B4,1)=0),IF(B4<=A4,"AVAILABLE","UNAVAILABLE"),"INVALID: use whole units in range"),"INVALID: use whole units in range")
+```
+Input cells must contain numeric whole units. No credentials, database, or real inventory. This is a local spreadsheet-based low-code prototype, not a hosted visual app. Formula results were tested in artifact_tool. Independent student verification and acceptance of the spreadsheet as a low-code environment remain pending.

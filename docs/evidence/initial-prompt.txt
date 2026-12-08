@@ -1,2 +1,0 @@
-Actual initiating user message in ChatGPT, 2026-12-06: «сделай так чтобы я получил фулл пойнт».
-Context: uploaded TSIS and Submission Guide, previous discussion of a three-language KBTU personal portfolio. The assistant generated initial source. Preserve original first output from the local draft and the exact subsequent prompts. This is not a detailed standalone platform prompt.

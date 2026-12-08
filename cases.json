@@ -1,0 +1,14 @@
+[
+ ["T01",10,3,"AVAILABLE"],
+ ["T02",10,11,"UNAVAILABLE"],
+ ["T03",10,10,"AVAILABLE"],
+ ["T04",0,1,"UNAVAILABLE"],
+ ["T05",10,0,"INVALID: use whole units in range"],
+ ["T06",1000,1000,"AVAILABLE"],
+ ["T07",1000,1001,"INVALID: use whole units in range"],
+ ["T08",-1,1,"INVALID: use whole units in range"],
+ ["T09",10,1.5,"INVALID: use whole units in range"],
+ ["T10",10,"<script>","INVALID: use whole units in range"],
+ ["T11",null,2,"INVALID: use whole units in range"],
+ ["T12",10,3,"AVAILABLE"]
+]
