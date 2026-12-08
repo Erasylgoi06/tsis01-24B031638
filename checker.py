@@ -2,6 +2,8 @@
 import json
 import sys
 
+INVALID = "INVALID: use whole units in range"
+
 
 def validate(stock, requested):
     for value in (stock, requested):
@@ -14,20 +16,28 @@ def validate(stock, requested):
 
 def check(stock, requested):
     if not validate(stock, requested):
-        return "INVALID: use whole units in range"
-    if requested <= stock:
-        return "AVAILABLE"
-    return "UNAVAILABLE"
+        return INVALID
+    return "AVAILABLE" if requested <= stock else "UNAVAILABLE"
 
 
-def main():
+def parse_args(args):
+    if len(args) != 1:
+        raise ValueError("expected exactly one JSON array")
+    values = json.loads(args[0])
+    if not isinstance(values, list) or len(values) != 2:
+        raise ValueError("expected two array elements")
+    return values
+
+
+def main(args=None):
     try:
-        stock, requested = json.loads(sys.argv[1])
-    except (IndexError, ValueError, TypeError):
-        print("INVALID: use whole units in range")
-        return
-    print(check(stock, requested))
+        stock, requested = parse_args(sys.argv[1:] if args is None else args)
+        result = check(stock, requested)
+    except (ValueError, TypeError, RecursionError):
+        result = INVALID
+    print(result)
+    return 2 if result == INVALID else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

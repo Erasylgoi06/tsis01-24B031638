@@ -1,9 +1,2 @@
-# Assignment 06 — Inventory availability checker
-Software Engineering / Yerasyl Amanbek
-This isolated branch does not alter the TSIS main branch or v1.0 tag.
-Run Python 3: `python checker.py '[10,3]'` or `python test_checker.py`.
-The workbook implementation is provided separately in the submission ZIP. Create a visual worksheet with stock in A4, request in B4, and this formula in C4:
-```excel
-=IFERROR(IF(AND(ISNUMBER(A4),ISNUMBER(B4),A4>=0,A4<=1000,B4>=1,B4<=1000,MOD(A4,1)=0,MOD(B4,1)=0),IF(B4<=A4,"AVAILABLE","UNAVAILABLE"),"INVALID: use whole units in range"),"INVALID: use whole units in range")
-```
-Input cells must contain numeric whole units. No credentials, database, or real inventory. This is a local spreadsheet-based low-code prototype, not a hosted visual app. Formula results were tested in artifact_tool. Independent student verification and acceptance of the spreadsheet as a low-code environment remain pending.
+# Inventory availability checker — Assignment 05
+Python 3.11+; no external dependencies. Read-only fictional stock, whole units 0–1000; request 1–1000. Run `python checker.py '[10,3]'` (AVAILABLE). Valid result exits 0; invalid input exits 2. Run `python test_checker.py` and `python -m compileall -q checker.py baseline.py test_checker.py`. No linter/type checker configured; compilation is a syntax check, not a substitute. No separate build step or production deployment. The submission ZIP contains baseline/final snapshots, shared audit_tests.py and logs. From package root: `python audit_tests.py baseline` (expected failures), `python audit_tests.py final` (all pass). See AGENTS.md before edits.
